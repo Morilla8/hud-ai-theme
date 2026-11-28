@@ -1,0 +1,5 @@
+{
+  "name": "hud-ai-theme",
+  "owner": { "name": "Morilla8" },
+  "plugins": [{ "name": "hud-ai", "source": "./" }]
+}
